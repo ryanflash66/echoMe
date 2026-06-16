@@ -1,0 +1,13 @@
+{
+  "k": 10,
+  "n_queries": 200,
+  "n_items": 500,
+  "cf_weight": 0.4,
+  "precision_at_k": 0.02,
+  "ndcg_at_k": 0.1146,
+  "precision_std": 0.0412,
+  "ndcg_std": 0.2611,
+  "random_baseline_precision_at_k": 0.0208,
+  "random_baseline_ndcg_at_k": 0.0208,
+  "ndcg_lift_over_random": 5.51
+}
